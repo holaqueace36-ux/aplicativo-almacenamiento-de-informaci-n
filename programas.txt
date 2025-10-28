@@ -1,0 +1,4 @@
+INF,Ingeniería Informática
+ADM,Administración de Empresas
+MED,Medicina
+soc,sociales
